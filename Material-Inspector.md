@@ -22,4 +22,4 @@ Changing properties at Runtime is done via Scripting and NextGenSprites offers y
 
 Now let's finish our first Material!
 
-Continue → [Finishing the Curvature Material](https://github.com/rubit0/NextGenSprites/wiki/Complete-Material)
+Continue → [Completing the Material](https://github.com/rubit0/NextGenSprites/wiki/Complete-Material)
