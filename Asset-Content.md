@@ -14,7 +14,7 @@ This Folder contains the Demo Scene which lets you play with different Material 
 ## Extras
 ![](https://github.com/rubit0/NextGenSprites/blob/master/wiki-assets/img/ngs_tutorial_projectfolder-extras.png)
 
-In the Extras folder you can find the [Bootstrap Assets](d) and Playmaker Actions.
+In the Extras folder you can find the [Bootstrap Assets](https://github.com/rubit0/NextGenSprites/wiki/Bootstrap-Assets) and [Playmaker Actions](https://github.com/rubit0/NextGenSprites/wiki/Playmaker-Actions).
 
 ## Shaders
 Currently the Shaders folder contains the Standard and FX shaders. Moving or renaming this Folder should be safe.
@@ -24,4 +24,4 @@ Here you can find the Material Inspectors and NextGenSprites namespace Helper Me
 
 Before we begin making our own Materials, we need to learn what they are and how they work.
 
-Continue → Material Workflow
+Continue → [Material Workflow](https://github.com/rubit0/NextGenSprites/wiki/Material-Workflow)
