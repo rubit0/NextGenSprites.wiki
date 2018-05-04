@@ -11,4 +11,4 @@ We can also tweak it a bit by setting Depth to 0.70, Tint to white and Gloss to 
 
 I think we have now the basics covered, time to move on to something more advanced. We will now make a Reflection Material where we also learn some basic masking techniques.
 
-Next → Reflection and Masking
+Next → [Finishing the tutorial](https://github.com/rubit0/NextGenSprites/wiki/Finish-Tutorial)
