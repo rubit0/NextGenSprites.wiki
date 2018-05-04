@@ -1,1 +1,7 @@
-* [Getting Started](https://github.com/rubit0/NextGenSprites/wiki/Asset-Content)
+## Getting Started
+* [01 Getting Started](https://github.com/rubit0/NextGenSprites/wiki/Asset-Content)
+* [02 Material Workflow](https://github.com/rubit0/NextGenSprites/wiki/Material-Workflow)
+* [03 First Material](https://github.com/rubit0/NextGenSprites/wiki/First-Material)
+* [04 Material Inspector](https://github.com/rubit0/NextGenSprites/wiki/Material-Inspector)
+* [05 Completing the Material](https://github.com/rubit0/NextGenSprites/wiki/Complete-Material)
+* [06 Finish Tutorial](https://github.com/rubit0/NextGenSprites/wiki/Finish-Tutorial)
