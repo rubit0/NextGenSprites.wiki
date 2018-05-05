@@ -15,3 +15,4 @@
 * [Sprite](https://github.com/rubit0/NextGenSprites/wiki/Sprite)
 * [Curvature](https://github.com/rubit0/NextGenSprites/wiki/Curvature)
 * [Reflection](https://github.com/rubit0/NextGenSprites/wiki/Reflection)
+* [Emission](https://github.com/rubit0/NextGenSprites/wiki/Emission)
