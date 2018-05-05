@@ -6,13 +6,13 @@
 * [05 Completing the Material](https://github.com/rubit0/NextGenSprites/wiki/Complete-Material)
 * [06 Finish Tutorial](https://github.com/rubit0/NextGenSprites/wiki/Finish-Tutorial)
 
-## Misc Tutorials
-* [Video Tutorials](https://github.com/rubit0/NextGenSprites/wiki/Video-Tutorials)
-* [Performance Tips](https://github.com/rubit0/NextGenSprites/wiki/Performance-Tips)
-
 ## Core
-* [Lighting Modes](https://github.com/rubit0/NextGenSprites/wiki/Lighting-Modes)
 * [Sprite](https://github.com/rubit0/NextGenSprites/wiki/Sprite)
 * [Curvature](https://github.com/rubit0/NextGenSprites/wiki/Curvature)
 * [Reflection](https://github.com/rubit0/NextGenSprites/wiki/Reflection)
 * [Emission](https://github.com/rubit0/NextGenSprites/wiki/Emission)
+
+## Misc Tutorials
+* [Lighting Modes](https://github.com/rubit0/NextGenSprites/wiki/Lighting-Modes)
+* [Video Tutorials](https://github.com/rubit0/NextGenSprites/wiki/Video-Tutorials)
+* [Performance Tips](https://github.com/rubit0/NextGenSprites/wiki/Performance-Tips)
