@@ -11,6 +11,7 @@
 * [Curvature](https://github.com/rubit0/NextGenSprites/wiki/Curvature)
 * [Reflection](https://github.com/rubit0/NextGenSprites/wiki/Reflection)
 * [Emission](https://github.com/rubit0/NextGenSprites/wiki/Emission)
+* [Transmission](https://github.com/rubit0/NextGenSprites/wiki/Transmission)
 
 ## Misc Tutorials
 * [Lighting Modes](https://github.com/rubit0/NextGenSprites/wiki/Lighting-Modes)
