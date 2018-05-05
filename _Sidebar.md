@@ -8,3 +8,4 @@
 
 ## Misc Tutorials
 * [Video Tutorials](https://github.com/rubit0/NextGenSprites/wiki/Video-Tutorials)
+* [Performance Tips](https://github.com/rubit0/NextGenSprites/wiki/Performance-Tips)
