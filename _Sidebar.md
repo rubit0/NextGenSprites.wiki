@@ -12,6 +12,10 @@
 * [Reflection](https://github.com/rubit0/NextGenSprites/wiki/Reflection)
 * [Emission](https://github.com/rubit0/NextGenSprites/wiki/Emission)
 * [Transmission](https://github.com/rubit0/NextGenSprites/wiki/Transmission)
+* [Dissolve](https://github.com/rubit0/NextGenSprites/wiki/Dissolve)
+
+## FX
+* [Glass](https://github.com/rubit0/NextGenSprites/wiki/Glass)
 
 ## Misc Tutorials
 * [Lighting Modes](https://github.com/rubit0/NextGenSprites/wiki/Lighting-Modes)
