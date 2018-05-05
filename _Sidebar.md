@@ -17,6 +17,7 @@
 ## FX
 * [Glass](https://github.com/rubit0/NextGenSprites/wiki/Glass)
 * [Lava](https://github.com/rubit0/NextGenSprites/wiki/Lava)
+* [Liquid](https://github.com/rubit0/NextGenSprites/wiki/Liquid)
 
 ## Misc Tutorials
 * [Lighting Modes](https://github.com/rubit0/NextGenSprites/wiki/Lighting-Modes)
