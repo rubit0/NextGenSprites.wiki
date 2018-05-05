@@ -7,4 +7,7 @@
 * [Material Inspector](https://github.com/rubit0/NextGenSprites/wiki/Material-Inspector)
 * [Complete our first Material](https://github.com/rubit0/NextGenSprites/wiki/Complete-Material)
 * [Finish Tutorial](https://github.com/rubit0/NextGenSprites/wiki/Finish-Tutorial)
-* Understanding Spritemasking with reflections
+
+## Misc tutorials
+* [Important collection for tutorials on Youtube](https://github.com/rubit0/NextGenSprites/wiki/Video-Tutorials)
+* [Performance Tips](https://github.com/rubit0/NextGenSprites/wiki/Performance-Tips)
