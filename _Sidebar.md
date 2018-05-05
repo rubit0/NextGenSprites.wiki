@@ -5,3 +5,6 @@
 * [04 Material Inspector](https://github.com/rubit0/NextGenSprites/wiki/Material-Inspector)
 * [05 Completing the Material](https://github.com/rubit0/NextGenSprites/wiki/Complete-Material)
 * [06 Finish Tutorial](https://github.com/rubit0/NextGenSprites/wiki/Finish-Tutorial)
+
+## Misc Tutorials
+* [Video Tutorials](https://github.com/rubit0/NextGenSprites/wiki/Video-Tutorials)
