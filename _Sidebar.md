@@ -12,3 +12,4 @@
 
 ## Core
 * [Lighting Modes](https://github.com/rubit0/NextGenSprites/wiki/Lighting-Modes)
+* [Sprite](https://github.com/rubit0/NextGenSprites/wiki/Sprite)
